@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# MATLAB
+*.asv
+*.m~
+*.mat
+*.mex*
+slprj/
+codegen/
+*.fig
+*.mlx.autosave
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
